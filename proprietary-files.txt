@@ -1161,7 +1161,6 @@ vendor/bin/trusty-ut-ctrl
 vendor/etc/init/android.hardware.gatekeeper-service.beanpod.rc
 vendor/etc/init/microtrust.init_thh.rc
 vendor/etc/init/microtrust.rc
-vendor/etc/init/mrm_isee.rc
 vendor/etc/init/vendor.microtrust.hardware.thh@2.0-service.rc
 vendor/etc/vintf/manifest/android.hardware.gatekeeper-service.beanpod.xml
 vendor/lib/libTEECommon.so
@@ -1455,8 +1454,6 @@ vendor/lib64/vendor.mediatek.hardware.pq_aidl-V7-ndk.so
 
 # Power
 vendor/etc/init/bootperf.rc
-vendor/etc/init/mtkpower_applist-mtk-default.rc
-vendor/etc/vintf/manifest/mtkpower_applist-mtk-default.xml
 vendor/etc/power_app_cfg.xml
 vendor/etc/powerscntbl.xml
 vendor/etc/xgf.cfg

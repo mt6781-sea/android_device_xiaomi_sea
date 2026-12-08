@@ -72,21 +72,8 @@ $(call soong_config_set_bool,android_hardware_audio,skip_speaker_layout_channel_
 TARGET_EXCLUDES_AUDIOFX := true
 
 PRODUCT_PACKAGES += \
-    android.hardware.audio.service \
-    android.hardware.audio@6.0-impl \
-    android.hardware.audio.effect@6.0-impl
-
-PRODUCT_PACKAGES += \
-    android.hardware.soundtrigger3-impl:64
-
-PRODUCT_PACKAGES += \
     audio.bluetooth.default:64 \
-    audio.usb.default:64 \
-    audio_policy.stub:64 \
     audio.r_submix.default:64 \
-    audio.primary.default:64
-
-PRODUCT_PACKAGES += \
     audio_policy.stub:64 \
     libopus.vendor:64 \
     audioclient-types-aidl-cpp.vendor:64 \
@@ -149,10 +136,6 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.consumerir.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.consumerir.xml
 
 # Display
-PRODUCT_PACKAGES += \
-    android.hardware.graphics.composer@3.3-service \
-    android.hardware.memtrack-service.mediatek
-
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display_id_4627039422300187648.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4627039422300187648.xml
 
@@ -187,11 +170,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/keylayout/uinput-fpc.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/uinput-fpc.kl \
     $(LOCAL_PATH)/configs/keylayout/uinput-goodix.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/uinput-goodix.kl
 
-# Gatekeeper
-PRODUCT_PACKAGES += \
-    android.hardware.gatekeeper@1.0-impl \
-    android.hardware.gatekeeper-service.beanpod
-
 # GNSS
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.location.gps.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.location.gps.xml
@@ -207,8 +185,7 @@ PRODUCT_PACKAGES += \
 
 # Rootdir
 PRODUCT_PACKAGES += \
-    init.insmod.sh \
-    init.pstore_blk.sh
+    init.insmod.sh
 
 # Init
 PRODUCT_PACKAGES += \
@@ -332,8 +309,7 @@ PRODUCT_COPY_FILES += \
 # Sensors
 PRODUCT_PACKAGES += \
     android.hardware.sensors-service.xiaomi-multihal \
-    android.hardware.sensors@2.0-subhal-impl-1.0:64 \
-    sensors.dynamic_sensor_hal:64
+    android.hardware.sensors@2.0-subhal-impl-1.0:64
 
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/hals.conf:$(TARGET_COPY_OUT_ODM)/etc/sensors/hals.conf \

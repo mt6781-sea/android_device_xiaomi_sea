@@ -168,7 +168,7 @@
             <instance>default</instance>
         </interface>
     </hal>
-    <hal format="aidl">
+    <hal format="aidl" optional="true">
         <name>vendor.mediatek.hardware.dmc</name>
         <fqname>IDmcService/default</fqname>
     </hal>
@@ -176,7 +176,7 @@
         <name>vendor.mediatek.hardware.mms</name>
         <fqname>IMms/default</fqname>
     </hal>
-    <hal format="aidl">
+    <hal format="aidl" optional="true">
         <name>vendor.mediatek.hardware.mtkpower</name>
         <version>2</version>
         <interface>
@@ -184,7 +184,7 @@
             <instance>default</instance>
         </interface>
     </hal>
-    <hal format="aidl">
+    <hal format="aidl" optional="true">
         <name>vendor.mediatek.hardware.mtkpower_applist</name>
         <version>2</version>
         <interface>
@@ -192,21 +192,21 @@
             <instance>default</instance>
         </interface>
     </hal>
-    <hal format="aidl">
+    <hal format="aidl" optional="true">
         <name>vendor.xiaomi.hardware.mrm</name>
         <interface>
             <name>IMrm</name>
             <instance>default</instance>
         </interface>
     </hal>
-    <hal format="aidl">
+    <hal format="aidl" optional="true">
         <name>vendor.xiaomi.hardware.mrm</name>
         <interface>
             <name>IMiCertificate</name>
             <instance>default</instance>
         </interface>
     </hal>
-    <hal format="aidl">
+    <hal format="aidl" optional="true">
         <name>vendor.xiaomi.hardware.mrm</name>
         <interface>
             <name>IMrmRemoteAuth</name>
@@ -402,7 +402,7 @@
             <instance>clearkey</instance>
         </interface>
     </hal>
-    <hal format="aidl">
+    <hal format="aidl" optional="true">
         <name>vendor.mediatek.hardware.engineermode</name>
         <version>2</version>
         <interface>
@@ -410,7 +410,7 @@
             <instance>default</instance>
         </interface>
     </hal>
-    <hal format="aidl">
+    <hal format="aidl" optional="true">
         <name>vendor.mediatek.hardware.nps.nos.fastswitch</name>
         <version>1</version>
         <interface>
@@ -418,19 +418,11 @@
             <instance>default</instance>
         </interface>
     </hal>
-    <hal format="aidl">
+    <hal format="aidl" optional="true">
         <name>vendor.xiaomi.hardware.micharge</name>
         <version>2</version>
         <interface>
             <name>IMiCharge</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <hal format="aidl">
-        <name>vendor.xiaomi.hw.touchfeature</name>
-        <version>1</version>
-        <interface>
-            <name>ITouchFeature</name>
             <instance>default</instance>
         </interface>
     </hal>
