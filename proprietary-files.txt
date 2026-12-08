@@ -964,7 +964,7 @@ vendor/lib64/vendor.mediatek.hardware.camera.security@1.0.so
 vendor/lib64/hw/android.hardware.camera.provider@2.6-impl-mediatek.so
 
 # Camera configs
-odm/etc/camera/camerabooster.json:vendor/etx/camera/camerabooster.json
+odm/etc/camera/camerabooster.json:vendor/etc/camera/camerabooster.json
 vendor/etc/camera/model/cap_ldc_model/ldc_cap_cache
 vendor/etc/camera/model/cap_ldc_model/ldc_cap_model
 vendor/etc/camera/model/cap_ldc_model/ldc_cap_policy
