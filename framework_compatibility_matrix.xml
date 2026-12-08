@@ -185,14 +185,6 @@
         </interface>
     </hal>
     <hal format="aidl" optional="true">
-        <name>vendor.mediatek.hardware.mtkpower_applist</name>
-        <version>2</version>
-        <interface>
-            <name>IMtkpower_applist</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <hal format="aidl" optional="true">
         <name>vendor.xiaomi.hardware.mrm</name>
         <interface>
             <name>IMrm</name>
