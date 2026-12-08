@@ -74,7 +74,7 @@ TARGET_EXCLUDES_AUDIOFX := true
 PRODUCT_PACKAGES += \
     android.hardware.audio.service \
     android.hardware.audio@6.0-impl \
-    android.hardware.audio.effect@6.0-impl \
+    android.hardware.audio.effect@6.0-impl
 
 PRODUCT_PACKAGES += \
     android.hardware.soundtrigger3-impl:64
@@ -83,7 +83,7 @@ PRODUCT_PACKAGES += \
     audio.bluetooth.default:64 \
     audio.usb.default:64 \
     audio_policy.stub:64 \
-    audio.r_submix.default:64
+    audio.r_submix.default:64 \
     audio.primary.default:64
 
 PRODUCT_PACKAGES += \

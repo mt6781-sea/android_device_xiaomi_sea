@@ -105,7 +105,10 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/bin/hw/android.hardware.graphics.allocator-V2-service-mediatek'
     ): blob_fixup()
         .replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
-    ('vendor/lib64/hw/audio.primary.mt6781.so',): blob_fixup()
+    (
+        'vendor/lib64/hw/audio.primary.mt6781.so',
+        'vendor/lib64/hw/vendor.mediatek.hardware.pq_aidl-impl.so',
+    ): blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
     (
         'vendor/lib64/hw/vendor.mediatek.hardware.pq_aidl-impl.so',
