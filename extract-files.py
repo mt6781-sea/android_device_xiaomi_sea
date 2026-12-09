@@ -36,6 +36,11 @@ namespace_imports = [
 def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
     return f'{lib}_{partition}' if partition == 'vendor' else None
 
+lib_fixups: lib_fixups_user_type = {
+    **lib_fixups,
+    'vendor.mediatek.hardware.videotelephony-V1-ndk': lib_fixup_vendor_suffix,
+}
+
 blob_fixups: blob_fixups_user_type = {
     ('vendor/lib64/hw/audio.primary.mediatek.so'): blob_fixup()
         .replace_needed('libalsautils.so', 'libalsautils-v34.so')
@@ -116,7 +121,8 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .replace_needed('vendor.mediatek.hardware.bluetooth.audio-V1-ndk', 'vendor.mediatek.hardware.bluetooth.audio-V3-ndk'),
 
-    ('vendor/bin/hw/android.hardware.audio.service-aidl.mediatek'): blob_fixup()
+    ('vendor/bin/hw/android.hardware.audio.service-aidl.mediatek',
+     'vendor/lib64/soundfx/libmisoundfx_aidl.so'): blob_fixup()
         .replace_needed('libaudio_aidl_conversion_common_ndk.so', 'libaudio_aidl_conversion_common_ndk_prebuilt.so'),
 
     ('vendor/lib/hw/android.hardware.audio.effect.aidl-impl-mediatek.so', 'vendor/lib64/hw/android.hardware.audio.effect.aidl-impl-mediatek.so'): blob_fixup()

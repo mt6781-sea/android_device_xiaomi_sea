@@ -91,6 +91,26 @@ PRODUCT_PACKAGES += \
     libhapticgenerator:64 \
     libldnhncr:64 \
     libreverbwrapper:64 \
+    libaecsw:64 \
+    libagc1sw:64 \
+    libagc2sw:64 \
+    libbassboostsw:64 \
+    libbundleaidl:64 \
+    libdownmixaidl:64 \
+    libdynamicsprocessingaidl:64 \
+    libenvreverbsw:64 \
+    libequalizersw:64 \
+    libextensioneffect:64 \
+    libhapticgeneratoraidl:64 \
+    libloudnessenhanceraidl:64 \
+    libnssw:64 \
+    libpreprocessingaidl:64 \
+    libpresetreverbsw:64 \
+    libreverbaidl:64 \
+    libspatializersw:64 \
+    libvirtualizersw:64 \
+    libvisualizeraidl:64 \
+    libvolumesw:64 \
     libprocessgroup.vendor:64
 
 PRODUCT_COPY_FILES += \
@@ -282,8 +302,9 @@ PRODUCT_PACKAGES += \
     libmtkperf_client \
     libmtkperf_client_vendor \
     libperfctl_vendor \
+    libperfmgr.vendor:64 \
     libpowerhalwrap \
-    libpowerhalwrap_vendor \
+    libpowerhalwrap_vendor
 
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
@@ -321,7 +342,8 @@ PRODUCT_COPY_FILES += \
 
 # Thermal
 PRODUCT_PACKAGES += \
-    android.hardware.thermal-service.mediatek
+    android.hardware.thermal-service.mediatek \
+    pixelatoms-cpp:64
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/thermal_info_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/thermal_info_config.json

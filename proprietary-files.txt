@@ -18,6 +18,8 @@ vendor/lib64/hw/audio.r_submix.mt6781.so
 vendor/lib64/hw/audio.usb.default.so
 vendor/lib64/hw/sound_trigger.primary.default.so
 vendor/lib64/hw/vendor.mediatek.hardware.audio-impl.so
+vendor/lib64/soundfx/libaudiopreprocessing_mtk.so
+vendor/lib64/soundfx/libmisoundfx_aidl.so
 vendor/lib64/libMtkSpeechEnh.so
 vendor/lib64/libMtkSpeechEnh_swb.so
 vendor/lib64/lib_iir.so
@@ -1662,6 +1664,7 @@ vendor/lib64/libstrongswan.so
 vendor/lib64/libwo.so
 vendor/lib64/vendor.mediatek.hardware.clientapi-V1-ndk.so
 vendor/lib64/vendor.mediatek.hardware.mtkradioex.sim-V1-ndk.so
+vendor/lib64/vendor.mediatek.hardware.videotelephony-V1-ndk.so
 
 # Sensors
 vendor/firmware/remoteproc_scp
